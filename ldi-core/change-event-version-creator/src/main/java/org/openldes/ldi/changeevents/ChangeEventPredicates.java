@@ -47,13 +47,13 @@ public record ChangeEventPredicates(
 				GENERIEK + "lokaleIdentificator",
 				GENERIEK + "naamruimte",
 				GENERIEK + "versieIdentificator",
-				CHANGEFEEDS + "attributen",
+				CHANGEFEEDS + "attribuut",
 				CHANGEFEEDS + "oudeWaarde",
 				CHANGEFEEDS + "nieuweWaarde",
 				CHANGEFEEDS + "invloedOpHuidigeToestand",
 				CHANGEFEEDS + "correctieCategorie",
-				CHANGEFEEDS + "corrigeert",
-				CHANGEFEEDS + "corrigeertVersieId",
+				CHANGEFEEDS + "corrigeertId",
+				CHANGEFEEDS + "corrigeertTijdstip",
 				CHANGEFEEDS + "foutieveWaarde");
 	}
 }

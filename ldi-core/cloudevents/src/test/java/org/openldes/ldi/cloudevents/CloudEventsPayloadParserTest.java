@@ -141,7 +141,7 @@ class CloudEventsPayloadParserTest {
 	void node_object_with_type_inside_attribute_value_is_parsed() {
 		JsonObject context = Json.createReader(new StringReader("""
 				{"@context": {"V": "https://example.org/vocab#", "Shape": "V:Shape", "coordinates": "V:coordinates",
-				 "attributen": {"@id": "V:attributen", "@container": "@set",
+				 "attributen": {"@id": "V:attribuut", "@container": "@set",
 				   "@context": {"naam": "@type", "nieuweWaarde": "V:nieuweWaarde", "geometrie": "V:geometrie"}}}}"""))
 				.readObject();
 		Model model = event(SCHEMA_A, """
