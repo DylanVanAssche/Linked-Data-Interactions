@@ -40,7 +40,7 @@ An event model has these parts. The predicates are the defaults and can be chang
 [] generiek:lokaleIdentificator "1" ;
    generiek:naamruimte "https://example.org/id/thing"^^xsd:anyURI ;
    generiek:versieIdentificator "2026-01-02T00:00:00+01:00" ;
-   cf:attributen [ a cf:status ;
+   cf:attribuut  [ a cf:status ;
                    cf:oudeWaarde <https://example.org/concept/a> ;
                    cf:nieuweWaarde <https://example.org/concept/b> ] .
 ```
